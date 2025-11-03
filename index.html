@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soulmates ❤️‍🩹</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Hearts -->
+    <div class="background-hearts">
+        <div class="heart-bg">❤️‍🩹</div>
+        <div class="heart-bg">❤️‍🩹</div>
+        <div class="heart-bg">❤️‍🩹</div>
+        <div class="heart-bg">❤️‍🩹</div>
+        <div class="heart-bg">❤️‍🩹</div>
+    </div>
+
+    <!-- Password Screen -->
+    <div id="password-screen">
+        <div class="password-container">
+            <div class="password-logo">
+                <h1>Soulmates</h1>
+                <div class="heart-icon">❤️‍🩹</div>
+            </div>
+            <input type="password" id="password-input" placeholder="Enter password">
+            <button id="password-submit">Enter</button>
+            <div id="password-error">Incorrect password, please try again</div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container" id="main-content">
+        <!-- Header -->
+        <header>
+            <div class="logo">
+                <h1>Soulmates</h1>
+                <span class="heart-pulse">❤️‍🩹</span>
+            </div>
+            <button class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </header>
+
+        <!-- Navigation Menu -->
+        <nav class="nav-menu">
+            <div class="nav-header">
+                <h3>Navigation</h3>
+                <button class="close-menu">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="nav-items">
+                <a href="#" class="nav-item" data-page="home">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="#" class="nav-item" data-page="media">
+                    <i class="fas fa-images"></i>
+                    <span>Media Gallery</span>
+                </a>
+                <a href="#" class="nav-item" data-page="notes">
+                    <i class="fas fa-sticky-note"></i>
+                    <span>Love Notes</span>
+                </a>
+                <a href="#" class="nav-item" data-page="voice">
+                    <i class="fas fa-microphone"></i>
+                    <span>Voice Messages</span>
+                </a>
+                <a href="#" class="nav-item" data-page="music">
+                    <i class="fas fa-music"></i>
+                    <span>Our Music</span>
+                </a>
+                <a href="#" class="nav-item" data-page="timeline">
+                    <i class="fas fa-history"></i>
+                    <span>Our Timeline</span>
+                </a>
+                <a href="#" class="nav-item" data-page="secrets">
+                    <i class="fas fa-lock"></i>
+                    <span>Secret Messages</span>
+                </a>
+                <a href="#" class="nav-item" data-page="reasons">
+                    <i class="fas fa-heart"></i>
+                    <span>Why I Love You</span>
+                </a>
+                <a href="#" class="nav-item" data-page="wishes">
+                    <i class="fas fa-star"></i>
+                    <span>Our Wishes</span>
+                </a>
+            </div>
+        </nav>
+
+        <!-- Pages Container -->
+        <main class="pages-container">
+            <!-- Home Page -->
+            <section class="page active" id="home" data-page="home">
+                <div class="page-content">
+                    <div class="heart-counter-section">
+                        <div class="heart-counter">
+                            <div class="heart-container">
+                                <div class="heart-shape">
+                                    <div class="counter">
+                                        <h2>Beautiful Moments Together</h2>
+                                        <div class="counter-numbers">
+                                            <div class="counter-unit">
+                                                <div class="counter-value" id="days">0</div>
+                                                <div class="counter-label">Days</div>
+                                            </div>
+                                            <div class="counter-unit">
+                                                <div class="counter-value" id="hours">0</div>
+                                                <div class="counter-label">Hours</div>
+                                            </div>
+                                            <div class="counter-unit">
+                                                <div class="counter-value" id="minutes">0</div>
+                                                <div class="counter-label">Minutes</div>
+                                            </div>
+                                            <div class="counter-unit">
+                                                <div class="counter-value" id="seconds">0</div>
+                                                <div class="counter-label">Seconds</div>
+                                            </div>
+                                        </div>
+                                        <div class="counter-message">Every second with you is a precious treasure</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="birthday-message-card">
+                        <div class="card-header">
+                            <h2>Birthday Wishes ❤️‍🩹</h2>
+                        </div>
+                        <div class="birthday-text" id="birthday-text">
+                            Every year you become more precious to me. Wishing you a birthday filled with joy and love. Thank you for being part of my life.
+                        </div>
+                        <button class="edit-btn" id="edit-birthday">
+                            <i class="fas fa-edit"></i>
+                            Edit Message
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Media Gallery Page -->
+            <section class="page" id="media" data-page="media">
+                <div class="page-header">
+                    <h1>Media Gallery</h1>
+                    <p>Our precious memories together</p>
+                </div>
+                <div class="page-content">
+                    <div class="media-grid" id="media-container">
+                        <!-- Media items will be added here dynamically -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Love Notes Page -->
+            <section class="page" id="notes" data-page="notes">
+                <div class="page-header">
+                    <h1>Love Notes</h1>
+                    <p>Sweet messages from the heart</p>
+                </div>
+                <div class="page-content">
+                    <div class="notes-grid" id="notes-container">
+                        <!-- Notes will be added here dynamically -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Voice Messages Page -->
+            <section class="page" id="voice" data-page="voice">
+                <div class="page-header">
+                    <h1>Voice Messages</h1>
+                    <p>Listen to our special moments</p>
+                </div>
+                <div class="page-content">
+                    <div class="voice-grid" id="voice-container">
+                        <!-- Voice messages will be added here dynamically -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Our Music Page -->
+            <section class="page" id="music" data-page="music">
+                <div class="page-header">
+                    <h1>Our Music</h1>
+                    <p>Songs that tell our story</p>
+                </div>
+                <div class="page-content">
+                    <div class="music-grid" id="music-container">
+                        <!-- Music items will be added here dynamically -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Timeline Page -->
+            <section class="page" id="timeline" data-page="timeline">
+                <div class="page-header">
+                    <h1>Our Timeline</h1>
+                    <p>Journey through our beautiful moments</p>
+                </div>
+                <div class="page-content">
+                    <div class="timeline" id="timeline-container">
+                        <!-- Timeline items will be added here dynamically -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Secret Messages Page -->
+            <section class="page" id="secrets" data-page="secrets">
+                <div class="page-header">
+                    <h1>Secret Messages</h1>
+                    <p>Special messages just for you</p>
+                </div>
+                <div class="page-content">
+                    <div class="secrets-grid" id="secrets-container">
+                        <!-- Secret messages will be added here dynamically -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Why I Love You Page -->
+            <section class="page" id="reasons" data-page="reasons">
+                <div class="page-header">
+                    <h1>Why I Love You</h1>
+                    <p>All the reasons you're amazing</p>
+                </div>
+                <div class="page-content">
+                    <div class="reasons-grid" id="reasons-container">
+                        <!-- Reasons will be added here dynamically -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Our Wishes Page -->
+            <section class="page" id="wishes" data-page="wishes">
+                <div class="page-header">
+                    <h1>Our Wishes</h1>
+                    <p>Dreams we want to achieve together</p>
+                </div>
+                <div class="page-content">
+                    <div class="wishes-grid" id="wishes-container">
+                        <!-- Wishes will be added here dynamically -->
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Floating Action Button -->
+        <button class="fab" id="fab">
+            <i class="fas fa-plus"></i>
+        </button>
+
+        <!-- Add Media Modal -->
+        <div class="modal" id="add-media-modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Add New Media</h3>
+                    <button class="close-modal">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label for="media-type">Media Type</label>
+                        <select id="media-type" class="form-control">
+                            <option value="image">Image</option>
+                            <option value="video">Video</option>
+                            <option value="audio">Audio Recording</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="media-file">Choose File</label>
+                        <input type="file" id="media-file" class="form-control" accept="image/*,video/*,audio/*">
+                    </div>
+                    <div class="form-group">
+                        <label for="media-title">Title</label>
+                        <input type="text" id="media-title" class="form-control" placeholder="Enter media title">
+                    </div>
+                    <div class="form-group">
+                        <label for="media-description">Description</label>
+                        <textarea id="media-description" class="form-control" placeholder="Enter media description"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="media-date">Date (Optional)</label>
+                        <input type="date" id="media-date" class="form-control">
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn-secondary" id="cancel-media">Cancel</button>
+                    <button class="btn-primary" id="add-media">Add Media</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Add Note Modal -->
+        <div class="modal" id="add-note-modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Add Love Note</h3>
+                    <button class="close-modal">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label for="note-title">Title</label>
+                        <input type="text" id="note-title" class="form-control" placeholder="Enter note title">
+                    </div>
+                    <div class="form-group">
+                        <label for="note-content">Message</label>
+                        <textarea id="note-content" class="form-control" placeholder="Write your love note..." rows="6"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="note-date">Date (Optional)</label>
+                        <input type="date" id="note-date" class="form-control">
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn-secondary" id="cancel-note">Cancel</button>
+                    <button class="btn-primary" id="save-note">Save Note</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Add Voice Message Modal -->
+        <div class="modal" id="add-voice-modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Add Voice Message</h3>
+                    <button class="close-modal">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label for="voice-title">Title</label>
+                        <input type="text" id="voice-title" class="form-control" placeholder="Enter voice message title">
+                    </div>
+                    <div class="form-group">
+                        <label for="voice-file">Choose Audio File</label>
+                        <input type="file" id="voice-file" class="form-control" accept="audio/*">
+                    </div>
+                    <div class="form-group">
+                        <label for="voice-description">Description (Optional)</label>
+                        <textarea id="voice-description" class="form-control" placeholder="Enter description"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="voice-date">Date (Optional)</label>
+                        <input type="date" id="voice-date" class="form-control">
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn-secondary" id="cancel-voice">Cancel</button>
+                    <button class="btn-primary" id="save-voice">Add Voice Message</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Add Music Modal -->
+        <div class="modal" id="add-music-modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Add Music</h3>
+                    <button class="close-modal">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label for="music-title">Song Title</label>
+                        <input type="text" id="music-title" class="form-control" placeholder="Enter song title">
+                    </div>
+                    <div class="form-group">
+                        <label for="music-artist">Artist</label>
+                        <input type="text" id="music-artist" class="form-control" placeholder="Enter artist name">
+                    </div>
+                    <div class="form-group">
+                        <label for="music-file">Choose Audio File</label>
+                        <input type="file" id="music-file" class="form-control" accept="audio/*">
+                    </div>
+                    <div class="form-group">
+                        <label for="music-memory">Memory (Optional)</label>
+                        <textarea id="music-memory" class="form-control" placeholder="What memory is associated with this song?"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="music-date">Date (Optional)</label>
+                        <input type="date" id="music-date" class="form-control">
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn-secondary" id="cancel-music">Cancel</button>
+                    <button class="btn-primary" id="save-music">Add Music</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Add Timeline Event Modal -->
+        <div class="modal" id="add-timeline-modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Add Timeline Event</h3>
+                    <button class="close-modal">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label for="timeline-date">Date</label>
+                        <input type="date" id="timeline-date" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="timeline-title">Event Title</label>
+                        <input type="text" id="timeline-title" class="form-control" placeholder="Enter event title" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="timeline-description">Description</label>
+                        <textarea id="timeline-description" class="form-control" placeholder="Describe this special moment..." rows="5" required></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn-secondary" id="cancel-timeline">Cancel</button>
+                    <button class="btn-primary" id="save-timeline">Add Event</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Add Secret Message Modal -->
+        <div class="modal" id="add-secret-modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Add Secret Message</h3>
+                    <button class="close-modal">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label for="secret-title">Title</label>
+                        <input type="text" id="secret-title" class="form-control" placeholder="Enter message title">
+                    </div>
+                    <div class="form-group">
+                        <label for="secret-content">Secret Message</label>
+                        <textarea id="secret-content" class="form-control" placeholder="Write your secret message..." rows="6" required></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn-secondary" id="cancel-secret">Cancel</button>
+                    <button class="btn-primary" id="save-secret">Save Secret</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Add Reason Modal -->
+        <div class="modal" id="add-reason-modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Add Reason</h3>
+                    <button class="close-modal">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label for="reason-content">Why I Love You</label>
+                        <textarea id="reason-content" class="form-control" placeholder="Add another reason why I love you..." rows="4" required></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn-secondary" id="cancel-reason">Cancel</button>
+                    <button class="btn-primary" id="save-reason">Add Reason</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Add Wish Modal -->
+        <div class="modal" id="add-wish-modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Add Wish</h3>
+                    <button class="close-modal">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label for="wish-title">Wish Title</label>
+                        <input type="text" id="wish-title" class="form-control" placeholder="Enter wish title" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="wish-description">Description</label>
+                        <textarea id="wish-description" class="form-control" placeholder="Describe your wish..." rows="4" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="wish-priority">Priority</label>
+                        <select id="wish-priority" class="form-control">
+                            <option value="high">High</option>
+                            <option value="medium" selected>Medium</option>
+                            <option value="low">Low</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn-secondary" id="cancel-wish">Cancel</button>
+                    <button class="btn-primary" id="save-wish">Add Wish</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Upload Progress Modal -->
+        <div class="modal" id="upload-modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Uploading File</h3>
+                </div>
+                <div class="modal-body">
+                    <div class="upload-progress">
+                        <div class="progress-bar">
+                            <div class="progress"></div>
+                        </div>
+                        <p id="upload-status">Starting upload...</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn-secondary" id="upload-cancel">Cancel</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Secret Password Modal -->
+        <div class="modal" id="secret-modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Enter Password</h3>
+                </div>
+                <div class="modal-body">
+                    <input type="password" id="secret-password-input" placeholder="Password: you love me more">
+                    <div id="secret-password-error"></div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn-secondary" id="secret-password-cancel">Cancel</button>
+                    <button class="btn-primary" id="secret-password-submit">Open</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Image Preview Modal -->
+        <div class="modal" id="image-modal">
+            <div class="modal-content image-modal">
+                <button class="close-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+                <img id="modal-image" src="" alt="">
+                <div class="image-caption">
+                    <h3 id="modal-title"></h3>
+                    <p id="modal-description"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
